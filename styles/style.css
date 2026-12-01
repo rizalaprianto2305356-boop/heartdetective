@@ -1,0 +1,97 @@
+/* ==========================================================
+   HEART DETECTIVE DESIGN SYSTEM
+-------------------------------------------------------------
+File    : style.css
+Author  : Heart Detective Team
+Version : 1.0.0
+
+Description
+-----------
+Global stylesheet.
+
+Contains:
+- Reset
+- Global Typography
+- Layout
+- Utility Classes
+- Global Animation
+
+DOES NOT CONTAIN:
+- Button
+- Badge
+- Patient Card
+- ECG Viewer
+- Modal
+
+Those belong to components.css
+========================================================== */
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================================
+   HTML & BODY
+========================================================== */
+
+html,
+body {
+
+    background: var(--color-background);
+
+    color: var(--color-text-primary);
+
+    font-family: var(--font-family);
+
+    font-size: var(--font-size-body);
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+}
+
+/* ==========================================================
+   STREAMLIT OVERRIDE
+========================================================== */
+
+/* Main Application */
+
+[data-testid="stAppViewContainer"] {
+
+    background: var(--color-background);
+
+    color: var(--color-text-primary);
+
+    font-family: var(--font-family);
+}
+
+
+/* Main Content */
+
+.block-container {
+
+    max-width: var(--layout-content_width);
+
+    padding-top: var(--spacing-lg);
+
+    padding-bottom: var(--spacing-xl);
+
+    padding-left: var(--spacing-lg);
+
+    padding-right: var(--spacing-lg);
+}

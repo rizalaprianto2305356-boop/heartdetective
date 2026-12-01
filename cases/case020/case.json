@@ -1,0 +1,202 @@
+{
+  "id": "case020",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #2"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Pak Slamet kembali dengan keluhan lemas yang menetap dan denyut nadi masih lambat di kisaran 50 kali per menit.",
+    "doctor_intro": "Selamat pagi Pak Slamet, bagaimana keluhan pusing dan lemasnya hari ini? Apakah sudah ada perubahan dibanding kunjungan kemarin?",
+    "patient_opening": "Pagi Dok... badan masih terasa lemas dan kepala agak berat kalau dipakai berjalan agak jauh di halaman rumah.",
+    "patient_responses": [
+      "Denyut nadi saya tetap lambat dan teratur di angka 50-an meskipun saya sudah mencoba berjalan ringan.",
+      "Kalau berdiri terlalu cepat dari kursi, pandangan sempat berkunang-kunang selama beberapa detik.",
+      "Tidak ada nyeri dada yang menjalar maupun sesak napas saat berbaring tidur.",
+      "Nafsu makan baik dan kebutuhan cairan harian selalu tercukupi.",
+      "Tidak ada riwayat demam atau infeksi sebelum keluhan lemas ini muncul.",
+      "Saya berharap hari ini bisa diketahui pasti sumber kelainan irama nadi saya agar penanganannya tepat."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Badan terasa lemas menetap dan kepala berat saat berjalan agak jauh",
+      "Pandangan sempat berkunang-kunang beberapa detik saat berdiri cepat",
+      "Denyut nadi tetap lambat teratur di angka 50 x/menit",
+      "Tidak ada nyeri dada menjalar maupun sesak napas saat berbaring"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Gerak tampak lambat dan berhati-hati"
+    ],
+    "vital_signs": {
+      "blood_pressure": "100/64 mmHg",
+      "heart_rate": 50,
+      "respiratory_rate": 19,
+      "temperature": 36.5,
+      "spo2": 96
+    },
+    "physical_exam": [
+      "Nadi teratur lambat 50 x/menit dengan tekanan darah 100/64 mmHg",
+      "Tidak ditemukan edema tungkai maupun ronkhi paru",
+      "Perfusi perifer masih cukup"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "220",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2723
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Junctional Rhythm / Ekstrasistol (JES)",
+      "clinical_decision": "Rujuk ke Dokter Spesialis Jantung (Sp.JP) untuk evaluasi Holter monitoring"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Badan terasa lemas menetap dan kepala berat saat berjalan agak jauh",
+          "Pandangan sempat berkunang-kunang beberapa detik saat berdiri cepat",
+          "Denyut nadi tetap lambat teratur di angka 50 x/menit",
+          "Tidak ada nyeri dada menjalar maupun sesak napas saat berbaring",
+          "Sadar penuh (compos mentis)",
+          "Gerak tampak lambat dan berhati-hati",
+          "Tekanan darah 100/64 mmHg",
+          "Heart rate 50",
+          "Nadi teratur lambat 50 x/menit dengan tekanan darah 100/64 mmHg",
+          "Tidak ditemukan edema tungkai maupun ronkhi paru",
+          "Perfusi perifer masih cukup"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Teratur (Regular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Terbalik (retrograde) di depan atau di belakang kompleks QRS",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Fokus AV Junctional (Junctional Rhythm / JES)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "junctional",
+          "nodus av",
+          "p terbalik",
+          "40-60",
+          "50"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "junctional",
+          "nodus av",
+          "p terbalik",
+          "40-60",
+          "50",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Junctional Rhythm / Ekstrasistol (JES) dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Junctional Rhythm / Ekstrasistol (JES)."
+  }
+}

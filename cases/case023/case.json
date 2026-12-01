@@ -1,0 +1,204 @@
+{
+  "id": "case023",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #2"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Mas Dimas datang kembali mengeluh jantungnya sering berdegup kencang sesekali setelah lembur dan merokok.",
+    "doctor_intro": "Selamat pagi Mas Dimas, apa yang membuat Mas datang hari ini? Keluhan berdegupnya terasa seperti apa?",
+    "patient_opening": "Pagi Dok... seminggu ini dada saya sering terasa 'jedug' sekali-sekali saat sedang duduk mendesain di depan komputer.",
+    "patient_responses": [
+      "Bulan ini memang banyak proyek kejar tayang sehingga saya sering lembur sampai jam dua atau tiga dini hari.",
+      "Kebiasaan merokok dan minum kopi manis juga meningkat cukup banyak selama lembur.",
+      "Sensasi detak menghentak itu muncul sporadis beberapa kali sehari, disusul jeda singkat lalu kembali normal.",
+      "Tidak disertai nyeri dada menjalar, sesak napas, keringat dingin, maupun kepala pusing.",
+      "Saat dipakai olahraga ringan justru keluhannya jarang terasa, lebih sering muncul waktu duduk diam malam hari.",
+      "Saya agak khawatir karena saat medical check-up bulan lalu hasil EKG saya masih normal."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Jantung sering terasa 'jedug' sesekali saat duduk bekerja malam sejak seminggu lalu",
+      "Riwayat sering lembur hingga dini hari dengan peningkatan konsumsi rokok dan kopi",
+      "Sensasi detak menghentak muncul sporadis diikuti jeda singkat",
+      "Tidak disertai nyeri dada menjalar, sesak napas, maupun pusing"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Tampak kurang tidur"
+    ],
+    "vital_signs": {
+      "blood_pressure": "132/84 mmHg",
+      "heart_rate": 90,
+      "respiratory_rate": 19,
+      "temperature": 36.6,
+      "spo2": 98
+    },
+    "physical_exam": [
+      "Palpasi nadi: teraba sesekali denyut prematur sporadis",
+      "Akral hangat, tidak ada edema perifer",
+      "Suara napas vesikuler normal"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "221",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 10816
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Premature Ventricular Contraction (PVC / VES)",
+      "clinical_decision": "Evaluasi faktor pencetus (kafein, stres, elektrolit) & pemantauan rawat jalan"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Jantung sering terasa 'jedug' sesekali saat duduk bekerja malam sejak seminggu lalu",
+          "Riwayat sering lembur hingga dini hari dengan peningkatan konsumsi rokok dan kopi",
+          "Sensasi detak menghentak muncul sporadis diikuti jeda singkat",
+          "Tidak disertai nyeri dada menjalar, sesak napas, maupun pusing",
+          "Sadar penuh (compos mentis)",
+          "Tampak kurang tidur",
+          "Tekanan darah 132/84 mmHg",
+          "Heart rate 90",
+          "Palpasi nadi: teraba sesekali denyut prematur sporadis",
+          "Akral hangat, tidak ada edema perifer",
+          "Suara napas vesikuler normal"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Tidak teratur — terdapat denyut prematur (Irregular with premature beats)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Tidak tampak sebelum denyut prematur tertentu",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Melebar (> 0,12 detik / > 3 kotak kecil) hanya pada denyut prematur",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Ada — Ventrikel Ekstrasistol (VES/PVC) tunggal / sporadis",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Fokus Ventrikel (VES/PVC / Ventrikel Takikardi)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "pvc",
+          "ves",
+          "sporadis",
+          "qrs melebar",
+          "stres",
+          "rokok"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "pvc",
+          "ves",
+          "sporadis",
+          "qrs melebar",
+          "stres",
+          "rokok",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Premature Ventricular Contraction (PVC / VES) dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Premature Ventricular Contraction (PVC / VES)."
+  }
+}

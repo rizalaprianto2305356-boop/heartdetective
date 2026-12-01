@@ -1,0 +1,79 @@
+{
+  "id": "patient009",
+  "name": "Bu Endang",
+  "age": 62,
+  "gender": "Perempuan",
+  "occupation": "Ibu Rumah Tangga",
+  "avatar": "patient009.png",
+  "description": "Mengeluhkan napas terasa pendek dan dada berdebar terutama saat naik tangga.",
+  "personality": "Sabar",
+  "history": [
+    "Hipertensi kronis",
+    "Pembesaran atrium"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Medium",
+      "title": "Gelombang Gigi Gergaji",
+      "history": [
+        "Hipertensi kronis",
+        "Pembesaran atrium"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Atrial Flutter",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case025",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Hard",
+      "title": "Perubahan ke Fibrilasi Atrium",
+      "history": [
+        "Hipertensi kronis",
+        "Pembesaran atrium"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Atrial Fibrillation (AF)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case026",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Easy",
+      "title": "Takikardia Sinus Saat Cemas",
+      "history": [
+        "Hipertensi kronis",
+        "Pembesaran atrium"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Sinus Tachycardia",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case027",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

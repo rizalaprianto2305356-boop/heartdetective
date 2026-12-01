@@ -1,0 +1,79 @@
+{
+  "id": "patient004",
+  "name": "Mbak Rina",
+  "age": 24,
+  "gender": "Perempuan",
+  "occupation": "Mahasiswi",
+  "avatar": "patient004.png",
+  "description": "Mahasiswi tingkat akhir yang sering begadang mengerjakan tugas sambil mengonsumsi kopi dalam jumlah banyak.",
+  "personality": "Cemas",
+  "history": [
+    "Konsumsi kafein tinggi",
+    "Kurang tidur"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Easy",
+      "title": "Irama Berubah Saat Menarik Napas",
+      "history": [
+        "Konsumsi kafein tinggi",
+        "Kurang tidur"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Sinus Arrhythmia",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case010",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Medium",
+      "title": "Berdebar Setelah Minum 3 Gelas Kopi",
+      "history": [
+        "Konsumsi kafein tinggi",
+        "Kurang tidur"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Atrial Contraction (PAC / AES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case011",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Easy",
+      "title": "Kontrol Setelah Mengurangi Kafein",
+      "history": [
+        "Konsumsi kafein tinggi",
+        "Kurang tidur"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Normal Sinus Rhythm (NSR)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 4,
+      "case_id": "case012",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

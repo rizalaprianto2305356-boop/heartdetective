@@ -1,0 +1,200 @@
+{
+  "id": "case028",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #1"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Pak Darmawan mengeluh badan terasa lesu dan denyut nadinya melambat sejak dosis obat jantungnya dinaikkan.",
+    "doctor_intro": "Selamat pagi Pak Darmawan, bisa ceritakan sejak kapan badan terasa lesu dan nadi melambat seperti ini?",
+    "patient_opening": "Pagi Dok... sejak lima hari lalu setelah dosis obat penurun detak jantung saya dinaikkan, badan rasanya lemas dan kurang bertenaga.",
+    "patient_responses": [
+      "Setiap pagi saya cek menggunakan tensimeter digital di rumah, denyut nadi selalu berada di angka 50 sampai 54 kali per menit.",
+      "Kalau bangun mendadak dari kursi kerja, kepala terasa agak berat sesaat sebelum seimbang kembali.",
+      "Tidak ada nyeri dada, sesak napas, maupun pingsan.",
+      "Irama nadinya tetap teratur, hanya saja ketukannya terasa jauh lebih lambat dari kebiasaan saya.",
+      "Saya tetap meminum obat sesuai resep dokter tanpa mengubah dosis sendiri.",
+      "Saya datang berkonsultasi untuk menanyakan apakah dosis obat jantung saya perlu disesuaikan kembali."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Badan terasa lesu dan kurang bertenaga sejak dosis obat penurun nadi dinaikkan 5 hari lalu",
+      "Denyut nadi terukur lambat di kisaran 50–54 x/menit tiap pagi",
+      "Kepala terasa agak berat sesaat ketika bangun mendadak dari kursi",
+      "Tidak ada nyeri dada, sesak napas, maupun pingsan"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Tampak tenang namun agak lesu"
+    ],
+    "vital_signs": {
+      "blood_pressure": "106/68 mmHg",
+      "heart_rate": 52,
+      "respiratory_rate": 17,
+      "temperature": 36.5,
+      "spo2": 98
+    },
+    "physical_exam": [
+      "Bradikardia teratur 52 x/menit, tekanan darah 106/68 mmHg",
+      "Akral hangat, perfusi perifer baik",
+      "Tidak ditemukan edema tungkai"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "123",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2821
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Sinus Bradycardia",
+      "clinical_decision": "Evaluasi faktor pencetus (kafein, stres, elektrolit) & pemantauan rawat jalan"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Badan terasa lesu dan kurang bertenaga sejak dosis obat penurun nadi dinaikkan 5 hari lalu",
+          "Denyut nadi terukur lambat di kisaran 50–54 x/menit tiap pagi",
+          "Kepala terasa agak berat sesaat ketika bangun mendadak dari kursi",
+          "Tidak ada nyeri dada, sesak napas, maupun pingsan",
+          "Sadar penuh (compos mentis)",
+          "Tampak tenang namun agak lesu",
+          "Tekanan darah 106/68 mmHg",
+          "Heart rate 52",
+          "Bradikardia teratur 52 x/menit, tekanan darah 106/68 mmHg",
+          "Akral hangat, perfusi perifer baik",
+          "Tidak ditemukan edema tungkai"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Teratur (Regular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Normal (positif di Lead II, selalu diikuti QRS)",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Nodus SA (Sinus Takikardia / Bradikardia / Sinus Aritmia)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "sinus bradikardia",
+          "52",
+          "beta-blocker",
+          "teratur"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "sinus bradikardia",
+          "52",
+          "beta-blocker",
+          "teratur",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Sinus Bradycardia dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Sinus Bradycardia."
+  }
+}

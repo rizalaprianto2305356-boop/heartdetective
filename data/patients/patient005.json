@@ -1,0 +1,79 @@
+{
+  "id": "patient005",
+  "name": "Pak Hendra",
+  "age": 68,
+  "gender": "Laki-laki",
+  "occupation": "Pedagang",
+  "avatar": "patient005.png",
+  "description": "Memiliki riwayat gangguan katup mitral dan kontrol rutin untuk memantau irama jantungnya.",
+  "personality": "Ramah",
+  "history": [
+    "Penyakit Katup Mitral",
+    "Hipertensi"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Medium",
+      "title": "Nadi Sangat Tidak Teratur",
+      "history": [
+        "Penyakit Katup Mitral",
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Atrial Fibrillation (AF)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case013",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Hard",
+      "title": "AF dengan Respon Ventrikel Cepat",
+      "history": [
+        "Penyakit Katup Mitral",
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Atrial Fibrillation (AF)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case014",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Medium",
+      "title": "Kontrol Rate Control AF",
+      "history": [
+        "Penyakit Katup Mitral",
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Atrial Fibrillation (AF)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case015",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

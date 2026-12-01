@@ -1,0 +1,75 @@
+{
+  "id": "patient006",
+  "name": "Bu Ratna",
+  "age": 45,
+  "gender": "Perempuan",
+  "occupation": "Pegawai Bank",
+  "avatar": "patient006.png",
+  "description": "Mengalami episode jantung berdebar mendadak saat tekanan pekerjaan meningkat.",
+  "personality": "Tegas",
+  "history": [
+    "Riwayat palpitasi berulang"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Hard",
+      "title": "Berdebar Mendadak 180 x/menit",
+      "history": [
+        "Riwayat palpitasi berulang"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Supraventricular Tachycardia (SVT)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case016",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Easy",
+      "title": "Pasca Konversi Irama Normal",
+      "history": [
+        "Riwayat palpitasi berulang"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Normal Sinus Rhythm (NSR)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 4,
+      "case_id": "case017",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Medium",
+      "title": "Ekstrasistol Atrial saat Kontrol",
+      "history": [
+        "Riwayat palpitasi berulang"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Atrial Contraction (PAC / AES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case018",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

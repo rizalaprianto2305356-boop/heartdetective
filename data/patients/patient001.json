@@ -1,0 +1,76 @@
+{
+  "id": "patient001",
+  "name": "Kakek Purno",
+  "age": 75,
+  "gender": "Laki-laki",
+  "occupation": "Petani Pensiunan",
+  "avatar": "patient001.png",
+  "description": "Seorang pensiunan petani yang tinggal di desa bersama istrinya. Masih sering berkebun ringan namun mudah lelah saat beraktivitas.",
+  "personality": "Tenang",
+  "history": [
+    "Hipertensi"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Medium",
+      "title": "Palpitasi Setelah Berkebun",
+      "history": [
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi PVC",
+        "Menghubungkan hipertensi dengan aritmia",
+        "Interpretasi ECG dasar"
+      ],
+      "estimated_time": 5,
+      "case_id": "case001",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Easy",
+      "title": "Kontrol Setelah Terapi",
+      "history": [
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Evaluasi hasil terapi",
+        "Interpretasi ECG normal",
+        "Monitoring pasien"
+      ],
+      "estimated_time": 4,
+      "case_id": "case002",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Hard",
+      "title": "Kambuh Karena Lalai",
+      "history": [
+        "Hipertensi",
+        "Menghentikan obat sendiri"
+      ],
+      "learning_goals": [
+        "Mengenali kekambuhan aritmia",
+        "Clinical reasoning",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case003",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

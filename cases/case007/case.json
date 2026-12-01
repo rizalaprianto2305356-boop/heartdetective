@@ -1,0 +1,202 @@
+{
+  "id": "case007",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #1"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Pak Budi pasien dengan riwayat penyakit jantung koroner datang pagi ini untuk kontrol rutin pasca pemasangan stent.",
+    "doctor_intro": "Selamat pagi Pak Budi, bagaimana kondisi fisik dan keluhan jantung Bapak selama menjalani aktivitas harian di rumah?",
+    "patient_opening": "Pagi Dok... sejauh ini kondisi saya stabil dan nyaman, tidak ada nyeri dada maupun sesak napas.",
+    "patient_responses": [
+      "Saya rutin jalan kaki santai selama 20 menit setiap pagi di sekitar kompleks tanpa keluhan dada terasa berat atau tertekan.",
+      "Semua obat pengencer darah, penurun kolesterol, dan obat jantung selalu saya konsumsi tepat waktu sesuai jadwal.",
+      "Denyut nadi yang sesekali saya raba sendiri saat beristirahat di rumah juga selalu terasa teratur.",
+      "Tidak ada keluhan pusing, kaki bengkak, maupun terbangun sesak di malam hari.",
+      "Pola makan rendah lemak dan rendah garam juga terus dijaga oleh istri saya di rumah.",
+      "Hari ini saya datang sesuai jadwal kontrol untuk evaluasi berkala dan pemeriksaan EKG rutin."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Kontrol berkala pasca pemasangan stent koroner",
+      "Tidak ada keluhan nyeri dada maupun rasa tertekan",
+      "Mampu berjalan santai 20 menit setiap pagi tanpa sesak",
+      "Kepatuhan minum obat rutin terjaga baik"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Hemodinamik stabil"
+    ],
+    "vital_signs": {
+      "blood_pressure": "130/80 mmHg",
+      "heart_rate": 72,
+      "respiratory_rate": 18,
+      "temperature": 36.6,
+      "spo2": 98
+    },
+    "physical_exam": [
+      "Bunyi jantung S1 dan S2 reguler 72 x/menit",
+      "Suara napas vesikuler, tidak ada ronkhi",
+      "Akral hangat, tidak ada edema tungkai"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "105",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2550
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Normal Sinus Rhythm (NSR)",
+      "clinical_decision": "Observasi & edukasi gaya hidup (tanpa terapi farmakologis segera)"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Kontrol berkala pasca pemasangan stent koroner",
+          "Tidak ada keluhan nyeri dada maupun rasa tertekan",
+          "Mampu berjalan santai 20 menit setiap pagi tanpa sesak",
+          "Kepatuhan minum obat rutin terjaga baik",
+          "Sadar penuh (compos mentis)",
+          "Hemodinamik stabil",
+          "Tekanan darah 130/80 mmHg",
+          "Heart rate 72",
+          "Bunyi jantung S1 dan S2 reguler 72 x/menit",
+          "Suara napas vesikuler, tidak ada ronkhi",
+          "Akral hangat, tidak ada edema tungkai"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Teratur (Regular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Normal (positif di Lead II, selalu diikuti QRS)",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Irama Sinus Normal (Normal Sinus Rhythm)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "normal",
+          "sinus",
+          "teratur",
+          "stabil",
+          "72"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "normal",
+          "sinus",
+          "teratur",
+          "stabil",
+          "72",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Normal Sinus Rhythm (NSR) dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Normal Sinus Rhythm (NSR)."
+  }
+}

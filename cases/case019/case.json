@@ -1,0 +1,202 @@
+{
+  "id": "case019",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #1"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Pak Slamet pensiunan guru olahraga mengeluh kepala sering terasa melayang dan denyut nadinya melambat sejak tiga hari lalu.",
+    "doctor_intro": "Selamat pagi Pak Slamet, keluhan pusing melayangnya muncul pada kondisi seperti apa dan sejak kapan dirasakan?",
+    "patient_opening": "Pagi Dok... sejak tiga hari ini kepala saya sering terasa ringan seperti melayang, terutama saat bangun dari duduk atau berdiri lama.",
+    "patient_responses": [
+      "Waktu saya hitung nadi di pergelangan tangan memakai stopwatch, denyutnya cuma sekitar 45 sampai 50 kali per menit.",
+      "Dulu waktu masih aktif melatih olahraga memang nadi istirahat saya agak lambat, tapi sekarang disertai badan cepat lemas dan mudah mengantuk.",
+      "Saya tidak sampai jatuh pingsan dan tidak merasakan nyeri dada maupun sesak napas.",
+      "Kalau sedang duduk tenang keluhan melayangnya berkurang, namun muncul lagi begitu saya berdiri berjalan.",
+      "Saya tidak sedang mengonsumsi obat penurun tekanan darah, obat tidur, maupun obat jantung apa pun.",
+      "Istri saya menyarankan segera periksa karena khawatir detak jantung saya terlalu lambat untuk usia 70 tahun."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Kepala terasa ringan seperti melayang saat bangun dari duduk sejak tiga hari lalu",
+      "Denyut nadi terhitung lambat di kisaran 45–50 x/menit",
+      "Badan terasa cepat lemas dan mudah mengantuk di siang hari",
+      "Tidak ada riwayat pingsan, nyeri dada, maupun konsumsi obat penurun nadi"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Tampak agak lemas"
+    ],
+    "vital_signs": {
+      "blood_pressure": "104/66 mmHg",
+      "heart_rate": 48,
+      "respiratory_rate": 18,
+      "temperature": 36.5,
+      "spo2": 97
+    },
+    "physical_exam": [
+      "Bradikardia teratur dengan frekuensi 48 x/menit",
+      "Tekanan darah 104/66 mmHg, akral masih hangat",
+      "Bunyi jantung S1 dan S2 lambat namun teratur"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "116",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2447
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Sinus Bradycardia",
+      "clinical_decision": "Rujuk ke Dokter Spesialis Jantung (Sp.JP) untuk evaluasi Holter monitoring"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Kepala terasa ringan seperti melayang saat bangun dari duduk sejak tiga hari lalu",
+          "Denyut nadi terhitung lambat di kisaran 45–50 x/menit",
+          "Badan terasa cepat lemas dan mudah mengantuk di siang hari",
+          "Tidak ada riwayat pingsan, nyeri dada, maupun konsumsi obat penurun nadi",
+          "Sadar penuh (compos mentis)",
+          "Tampak agak lemas",
+          "Tekanan darah 104/66 mmHg",
+          "Heart rate 48",
+          "Bradikardia teratur dengan frekuensi 48 x/menit",
+          "Tekanan darah 104/66 mmHg, akral masih hangat",
+          "Bunyi jantung S1 dan S2 lambat namun teratur"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Teratur (Regular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Normal (positif di Lead II, selalu diikuti QRS)",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Nodus SA (Sinus Takikardia / Bradikardia / Sinus Aritmia)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "sinus bradikardia",
+          "hr < 60",
+          "48",
+          "teratur",
+          "pusing"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "sinus bradikardia",
+          "hr < 60",
+          "48",
+          "teratur",
+          "pusing",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Sinus Bradycardia dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Sinus Bradycardia."
+  }
+}

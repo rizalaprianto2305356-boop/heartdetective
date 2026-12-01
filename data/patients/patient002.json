@@ -1,0 +1,79 @@
+{
+  "id": "patient002",
+  "name": "Ibu Siti",
+  "age": 58,
+  "gender": "Perempuan",
+  "occupation": "Guru SD",
+  "avatar": "patient002.png",
+  "description": "Seorang guru sekolah dasar dengan riwayat hipertensi dan diabetes melitus tipe 2 yang sedang menjalani penyesuaian obat.",
+  "personality": "Kooperatif",
+  "history": [
+    "Hipertensi",
+    "Diabetes Melitus Tipe 2"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Easy",
+      "title": "Berdebar Saat Demam & Dehidrasi",
+      "history": [
+        "Hipertensi",
+        "Diabetes Melitus Tipe 2"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Sinus Tachycardia",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case004",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Medium",
+      "title": "Detak Terasa Meloncat",
+      "history": [
+        "Hipertensi",
+        "Diabetes Melitus Tipe 2"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Ventricular Contraction (PVC / VES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case005",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Easy",
+      "title": "Evaluasi Pasca Penyesuaian Obat",
+      "history": [
+        "Hipertensi",
+        "Diabetes Melitus Tipe 2"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Normal Sinus Rhythm (NSR)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 4,
+      "case_id": "case006",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

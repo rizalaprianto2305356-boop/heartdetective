@@ -1,0 +1,202 @@
+{
+  "id": "case012",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #3"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Mbak Rina datang untuk kontrol setelah menjalankan saran mengurangi kafein dan memperbaiki jam tidur.",
+    "doctor_intro": "Selamat pagi Mbak Rina, wajahnya tampak jauh lebih segar hari ini. Bagaimana keluhan berdebarnya setelah berhenti minum kopi?",
+    "patient_opening": "Pagi Dok... benar kata Dokter, setelah saya stop kopi dan tidur cukup tujuh jam sehari, detak loncatnya sudah hilang sama sekali.",
+    "patient_responses": [
+      "Selama dua minggu terakhir dada terasa tenang meskipun saya sedang padat menyusun revisi skripsi.",
+      "Sekarang saya mengganti kebiasaan minum kopi dengan air putih yang cukup dan sesekali teh herbal tanpa kafein.",
+      "Tidak ada lagi rasa berdebar kaget, panik, pusing, maupun cepat lelah saat beraktivitas di kampus.",
+      "Pola makan saya juga sudah kembali teratur tiga kali sehari tanpa begadang lewat tengah malam.",
+      "Stamina tubuh terasa jauh lebih bugar saat bangun tidur di pagi hari.",
+      "Terima kasih banyak Dok, saya datang untuk memastikan rekam EKG saya hari ini sudah kembali normal."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Kontrol evaluasi setelah menghentikan konsumsi kopi dan memperbaiki jam tidur",
+      "Sensasi detak loncat di dada sudah menghilang sepenuhnya",
+      "Stamina tubuh membaik saat menjalani aktivitas kuliah",
+      "Tidak ada keluhan pusing, panik, maupun cepat lelah"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Tampak bugar dan tenang"
+    ],
+    "vital_signs": {
+      "blood_pressure": "114/72 mmHg",
+      "heart_rate": 70,
+      "respiratory_rate": 16,
+      "temperature": 36.5,
+      "spo2": 99
+    },
+    "physical_exam": [
+      "Nadi radialis teratur 70 x/menit dengan isi cukup",
+      "Bunyi jantung S1 dan S2 reguler",
+      "Pemeriksaan fisik umum dalam batas normal"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "113",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2872
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Normal Sinus Rhythm (NSR)",
+      "clinical_decision": "Observasi & edukasi gaya hidup (tanpa terapi farmakologis segera)"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Kontrol evaluasi setelah menghentikan konsumsi kopi dan memperbaiki jam tidur",
+          "Sensasi detak loncat di dada sudah menghilang sepenuhnya",
+          "Stamina tubuh membaik saat menjalani aktivitas kuliah",
+          "Tidak ada keluhan pusing, panik, maupun cepat lelah",
+          "Sadar penuh (compos mentis)",
+          "Tampak bugar dan tenang",
+          "Tekanan darah 114/72 mmHg",
+          "Heart rate 70",
+          "Nadi radialis teratur 70 x/menit dengan isi cukup",
+          "Bunyi jantung S1 dan S2 reguler",
+          "Pemeriksaan fisik umum dalam batas normal"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Teratur (Regular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Normal (positif di Lead II, selalu diikuti QRS)",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Irama Sinus Normal (Normal Sinus Rhythm)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "normal",
+          "sinus",
+          "teratur",
+          "kafein",
+          "70"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "normal",
+          "sinus",
+          "teratur",
+          "kafein",
+          "70",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Normal Sinus Rhythm (NSR) dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Normal Sinus Rhythm (NSR)."
+  }
+}

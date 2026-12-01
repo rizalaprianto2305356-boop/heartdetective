@@ -1,0 +1,79 @@
+{
+  "id": "patient010",
+  "name": "Pak Darmawan",
+  "age": 66,
+  "gender": "Laki-laki",
+  "occupation": "Wiraswasta",
+  "avatar": "patient010.png",
+  "description": "Pasien evaluasi komprehensif kardiologi dengan riwayat aritmia ventrikel berulang.",
+  "personality": "Kritis",
+  "history": [
+    "Kardiomiopati iskemik",
+    "Hipertensi"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Easy",
+      "title": "Efek Dosis Beta-Blocker Berlebih",
+      "history": [
+        "Kardiomiopati iskemik",
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Sinus Bradycardia",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case028",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Hard",
+      "title": "Ekstrasistol Ventrikel Multifokal",
+      "history": [
+        "Kardiomiopati iskemik",
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Ventricular Contraction (PVC / VES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case029",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Hard",
+      "title": "Takikardia Ventrikel Mengancam Jiwa",
+      "history": [
+        "Kardiomiopati iskemik",
+        "Hipertensi"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Ventricular Tachycardia (VT)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 8,
+      "case_id": "case030",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

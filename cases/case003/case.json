@@ -1,0 +1,206 @@
+{
+  "id": "case003",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #3"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Kakek Purno datang lagi sore ini dengan wajah tampak gelisah dan lemas, mengeluh jantungnya berdebar beruntun setelah menghentikan obatnya sendiri.",
+    "doctor_intro": "Selamat sore Kakek Purno, silakan bersandar dan tarik napas perlahan dulu. Bisa ceritakan apa yang Kakek rasakan sejak kemarin?",
+    "patient_opening": "Sore Dok... jantung saya rasanya jedag-jedug beruntun tidak karuan dan kepala terasa melayang sejak kemarin sore.",
+    "patient_responses": [
+      "Terus terang minggu lalu saya merasa badan sudah sembuh dan enak, jadi obat jantung serta darah tingginya saya hentikan sendiri tanpa lapor.",
+      "Kemarin siang karena merasa sudah kuat, saya sempat mencangkul tanah agak lama di kebun belakang rumah.",
+      "Tidak lama setelah itu dada langsung berdebar kencang berulang-ulang setiap beberapa detik disertai napas yang terasa agak pendek.",
+      "Kepala terasa ringan dan kliyengan terutama kalau saya berdiri agak lama, meskipun saya belum sampai jatuh pingsan.",
+      "Semalam tidur saya juga tidak tenang karena detak jantungnya terus terasa menghentak-hentak.",
+      "Saya menyesal berhenti minum obat sendiri Dok, saya takut kondisi jantung saya bertambah parah."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Jantung berdebar hebat beruntun sejak kemarin sore",
+      "Kepala terasa melayang dan kliyengan saat berdiri",
+      "Napas terasa pendek setelah aktivitas mencangkul",
+      "Riwayat menghentikan obat jantung dan hipertensi sendiri sejak seminggu lalu"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Tampak gelisah dan lemas"
+    ],
+    "vital_signs": {
+      "blood_pressure": "172/104 mmHg",
+      "heart_rate": 108,
+      "respiratory_rate": 24,
+      "temperature": 36.7,
+      "spo2": 95
+    },
+    "physical_exam": [
+      "Akral hangat",
+      "Tidak ditemukan edema tungkai",
+      "Auskultasi jantung: irama tidak teratur dengan denyut prematur berpola setiap 2 denyut (bigemini)"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "119",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 9736
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Premature Ventricular Contraction (PVC / VES)",
+      "clinical_decision": "Pemberian terapi antiaritmia / beta-blocker & pemeriksaan ekokardiografi"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Jantung berdebar hebat beruntun sejak kemarin sore",
+          "Kepala terasa melayang dan kliyengan saat berdiri",
+          "Napas terasa pendek setelah aktivitas mencangkul",
+          "Riwayat menghentikan obat jantung dan hipertensi sendiri sejak seminggu lalu",
+          "Sadar penuh (compos mentis)",
+          "Tampak gelisah dan lemas",
+          "Tekanan darah 172/104 mmHg",
+          "Heart rate 108",
+          "Akral hangat",
+          "Tidak ditemukan edema tungkai",
+          "Auskultasi jantung: irama tidak teratur dengan denyut prematur berpola setiap 2 denyut (bigemini)"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Tidak teratur — terdapat denyut prematur (Irregular with premature beats)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Tidak tampak sebelum denyut prematur tertentu",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Melebar (> 0,12 detik / > 3 kotak kecil) hanya pada denyut prematur",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Ada — Ventrikel Ekstrasistol berpola (Bigemini / Trigemini / Couplet)",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Fokus Ventrikel (VES/PVC / Ventrikel Takikardi)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "pvc",
+          "ves",
+          "bigemini",
+          "prematur",
+          "qrs melebar",
+          "putus obat",
+          "hipertensi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "pvc",
+          "ves",
+          "bigemini",
+          "prematur",
+          "qrs melebar",
+          "putus obat",
+          "hipertensi",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Premature Ventricular Contraction (PVC / VES) dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Premature Ventricular Contraction (PVC / VES)."
+  }
+}

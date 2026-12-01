@@ -1,0 +1,13 @@
+tensorflow
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+wfdb
+streamlit
+google-genai
+Pillow
+rembg
+onnxruntime
+google-genai

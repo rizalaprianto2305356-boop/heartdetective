@@ -1,0 +1,225 @@
+{
+  "id": "case001",
+  "version": "1.2",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Pagi hari"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, pasien berikutnya Kakek Purno, 75 tahun, datang ke Poli Jantung pagi ini dengan keluhan jantung berdebar sejak selesai beraktivitas di kebun.",
+    "doctor_intro": "Selamat pagi Kakek Purno, saya dokter muda yang akan memeriksa Kakek hari ini. Silakan duduk yang nyaman, bisa ceritakan apa yang Kakek rasakan sejak pagi tadi?",
+    "patient_opening": "Pagi Dok... sejak selesai berkebun pagi tadi jantung saya terasa berdebar-debar tidak enak, rasanya seperti ada detakan yang menghentak di dada.",
+    "patient_responses": [
+      "Tadi pagi sekitar jam tujuh saya menyiram tanaman dan mencabut rumput sebentar di halaman belakang, lalu tiba-tiba dada mulai berdebar.",
+      "Setelah itu badan saya terasa cepat sekali lelah, padahal hanya berjalan pelan dari kebun masuk ke dalam rumah.",
+      "Kadang-kadang bagian dada sebelah kiri terasa kurang nyaman dan agak mengganjal, meskipun tidak sampai nyeri tajam.",
+      "Alhamdulillah saya tidak sampai pingsan, mata juga tidak gelap, hanya saja kalau berdiri lama terasa agak capek.",
+      "Saya memang punya riwayat tekanan darah tinggi sejak beberapa tahun lalu dan rutin kontrol, namun baru kali ini merasakan debaran seperti ini.",
+      "Terus terang saya jadi agak khawatir Dok, takutnya jantung saya kenapa-napa karena sebelumnya tidak pernah begini."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Jantung berdebar sejak selesai berkebun pagi hari",
+      "Cepat lelah meski hanya berjalan jarak pendek",
+      "Dada sebelah kiri terasa tidak nyaman dan mengganjal",
+      "Tidak ada riwayat pingsan (sinkop)"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Kooperatif saat anamnesis",
+      "Tampak sedikit cemas"
+    ],
+    "vital_signs": {
+      "blood_pressure": "160/100 mmHg",
+      "heart_rate": 96,
+      "respiratory_rate": 20,
+      "temperature": 36.8,
+      "spo2": 97
+    },
+    "physical_exam": [
+      "Akral hangat, perfusi perifer baik",
+      "Tidak ditemukan edema pada kedua tungkai",
+      "Palpasi nadi radialis: irama dasar teratur dengan sesekali denyut prematur dan jeda"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "100",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 1908
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Premature Ventricular Contraction (PVC / VES)",
+      "clinical_decision": "Rujuk ke Dokter Spesialis Jantung (Sp.JP) untuk evaluasi Holter monitoring"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "draft-2",
+    "weights": null,
+    "rubric": {
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "palpitasi",
+          "jantung berdebar",
+          "nadi",
+          "ecg",
+          "ekg",
+          "qrs",
+          "prematur",
+          "ventrikel",
+          "denyut"
+        ],
+        "link_terms": [
+          "sesuai",
+          "mendukung",
+          "mengarah",
+          "berhubungan",
+          "karena",
+          "sehingga"
+        ]
+      },
+      "clinical_information": {
+        "relevant_findings": [
+          "Jantung berdebar sejak selesai berkebun pagi hari",
+          "Cepat lelah meski hanya berjalan jarak pendek",
+          "Dada sebelah kiri terasa tidak nyaman dan mengganjal",
+          "Tidak ada riwayat pingsan (sinkop)",
+          "Sadar penuh (compos mentis)",
+          "Kooperatif saat anamnesis",
+          "Tampak sedikit cemas",
+          "Tekanan darah 160/100 mmHg",
+          "Heart rate 96",
+          "Akral hangat, perfusi perifer baik",
+          "Tidak ditemukan edema pada kedua tungkai",
+          "Palpasi nadi radialis: irama dasar teratur dengan sesekali denyut prematur dan jeda"
+        ],
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Tidak teratur — terdapat denyut prematur (Irregular with premature beats)",
+            "label": "Irama",
+            "options": [
+              "Regular",
+              "Irregular"
+            ]
+          },
+          "qrs": {
+            "expected": "Melebar (> 0,12 detik / > 3 kotak kecil) hanya pada denyut prematur",
+            "label": "QRS",
+            "options": [
+              "Narrow",
+              "Wide"
+            ]
+          },
+          "premature_beat": {
+            "expected": "Ada — Ventrikel Ekstrasistol (VES/PVC) tunggal / sporadis",
+            "label": "Denyut prematur",
+            "options": [
+              "Present",
+              "Absent"
+            ]
+          },
+          "p_wave": {
+            "expected": "Tidak tampak sebelum denyut prematur tertentu",
+            "label": "Gelombang P"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Fokus Ventrikel (VES/PVC / Ventrikel Takikardi)",
+            "label": "Kesimpulan Irama / Fokus Impuls"
+          }
+        }
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "palpitasi",
+          "jantung berdebar",
+          "nadi",
+          "ecg",
+          "ekg",
+          "qrs",
+          "prematur",
+          "ventrikel",
+          "denyut",
+          "hipertensi",
+          "tekanan darah"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "mendukung",
+          "sesuai",
+          "mengarah",
+          "perlu",
+          "rujuk"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "prototype",
+      "expert_validation_required": true,
+      "weights_applied": false,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Diagnosis dan keputusan klinis sudah sesuai. Pasien mendapatkan penanganan yang tepat.",
+    "failure": "Masih terdapat kekurangan dalam observasi dan pengambilan keputusan klinis."
+  }
+}

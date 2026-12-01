@@ -1,0 +1,79 @@
+{
+  "id": "patient008",
+  "name": "Mas Dimas",
+  "age": 32,
+  "gender": "Laki-laki",
+  "occupation": "Desainer Grafis",
+  "avatar": "patient008.png",
+  "description": "Pekerja kreatif dengan jam kerja tidak teratur yang mengeluhkan sensasi detak jantung meloncat.",
+  "personality": "Santai",
+  "history": [
+    "Stres kerja",
+    "Merokok"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Easy",
+      "title": "Pemeriksaan Kesehatan Berkala",
+      "history": [
+        "Stres kerja",
+        "Merokok"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Normal Sinus Rhythm (NSR)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 4,
+      "case_id": "case022",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Medium",
+      "title": "Berdebar Setelah Lembur & Merokok",
+      "history": [
+        "Stres kerja",
+        "Merokok"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Ventricular Contraction (PVC / VES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case023",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Hard",
+      "title": "Pola Trigemini Saat Stres Akut",
+      "history": [
+        "Stres kerja",
+        "Merokok"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Ventricular Contraction (PVC / VES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case024",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

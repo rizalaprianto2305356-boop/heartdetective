@@ -1,0 +1,204 @@
+{
+  "id": "case014",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #2"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Pak Hendra datang dengan napas agak memburu dan mengeluh jantungnya berpacu sangat cepat serta tidak beraturan sejak pagi.",
+    "doctor_intro": "Selamat pagi Pak Hendra, silakan duduk bersandar dulu. Keluhan berdebar cepat dan sesaknya mulai memberat sejak kapan?",
+    "patient_opening": "Pagi Dok... sejak pagi tadi debaran jantung saya terasa jauh lebih kencang dan berantakan dari biasanya, dada juga terasa sesak.",
+    "patient_responses": [
+      "Berjalan pelan dari tempat parkir ke ruang poli saja saya sudah harus berhenti dua kali untuk mengatur napas.",
+      "Rasanya seperti ada banyak detakan kecil yang tumpang tindih dengan sangat cepat di dalam dada.",
+      "Kepala terasa agak berat dan badan lemas, meskipun saya masih sadar penuh dan tidak ada nyeri dada tajam.",
+      "Kemarin malam saya sempat kurang tidur karena mengurus kiriman barang dan lupa minum obat sore hari.",
+      "Tidak ada batuk berdahak maupun demam sebelum keluhan sesak ini muncul.",
+      "Saya merasa tidak kuat bekerja hari ini sehingga langsung meminta anak saya mengantar ke rumah sakit."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Debaran jantung terasa sangat kencang dan berantakan sejak pagi",
+      "Sesak napas saat berjalan jarak pendek dari tempat parkir",
+      "Kepala terasa berat dan badan lemas",
+      "Riwayat kurang tidur dan lupa minum obat sore kemarin"
+    ],
+    "general_observation": [
+      "Tampak lelah dan napas agak memburu",
+      "Sadar penuh (compos mentis)"
+    ],
+    "vital_signs": {
+      "blood_pressure": "148/94 mmHg",
+      "heart_rate": 138,
+      "respiratory_rate": 25,
+      "temperature": 36.7,
+      "spo2": 94
+    },
+    "physical_exam": [
+      "Auskultasi jantung: irama sangat tidak teratur dengan laju cepat 138 x/menit",
+      "Defisit nadi jelas pada palpasi radialis",
+      "Ronkhi minimal di basal paru"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "203",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2933
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Atrial Fibrillation (AF)",
+      "clinical_decision": "Pemberian terapi antiaritmia / beta-blocker & pemeriksaan ekokardiografi"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Debaran jantung terasa sangat kencang dan berantakan sejak pagi",
+          "Sesak napas saat berjalan jarak pendek dari tempat parkir",
+          "Kepala terasa berat dan badan lemas",
+          "Riwayat kurang tidur dan lupa minum obat sore kemarin",
+          "Tampak lelah dan napas agak memburu",
+          "Sadar penuh (compos mentis)",
+          "Tekanan darah 148/94 mmHg",
+          "Heart rate 138",
+          "Auskultasi jantung: irama sangat tidak teratur dengan laju cepat 138 x/menit",
+          "Defisit nadi jelas pada palpasi radialis",
+          "Ronkhi minimal di basal paru"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Sangat tidak teratur tanpa pola (Irregularly irregular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Tidak dapat diidentifikasi (garis dasar keriting / fibrilasi)",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Fokus Atrium (AF / Atrial Flutter / PAC)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "atrial fibrilasi",
+          "af",
+          "rvr",
+          "138",
+          "irregularly irregular",
+          "beta-blocker"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "atrial fibrilasi",
+          "af",
+          "rvr",
+          "138",
+          "irregularly irregular",
+          "beta-blocker",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Atrial Fibrillation (AF) dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Atrial Fibrillation (AF)."
+  }
+}

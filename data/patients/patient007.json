@@ -1,0 +1,75 @@
+{
+  "id": "patient007",
+  "name": "Pak Slamet",
+  "age": 70,
+  "gender": "Laki-laki",
+  "occupation": "Pensiunan Guru Olahraga",
+  "avatar": "patient007.png",
+  "description": "Mantan guru olahraga yang mengeluh kepala terasa ringan dan denyut nadi melambat.",
+  "personality": "Tenang",
+  "history": [
+    "Bradikardia simptomatik"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Easy",
+      "title": "Denyut Nadi Lambat & Pusing",
+      "history": [
+        "Bradikardia simptomatik"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Sinus Bradycardia",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case019",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Hard",
+      "title": "Irama Pengganti dari Nodus AV",
+      "history": [
+        "Bradikardia simptomatik"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Junctional Rhythm / Ekstrasistol (JES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 7,
+      "case_id": "case020",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Easy",
+      "title": "Evaluasi Pemulihan Nodus SA",
+      "history": [
+        "Bradikardia simptomatik"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Normal Sinus Rhythm (NSR)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 4,
+      "case_id": "case021",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

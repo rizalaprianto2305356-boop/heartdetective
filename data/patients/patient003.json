@@ -1,0 +1,79 @@
+{
+  "id": "patient003",
+  "name": "Pak Budi",
+  "age": 64,
+  "gender": "Laki-laki",
+  "occupation": "Pensiunan Teknisi",
+  "avatar": "patient003.png",
+  "description": "Memiliki riwayat penyakit jantung koroner dan sering mengalami berdebar saat kelelahan fisik.",
+  "personality": "Serius",
+  "history": [
+    "Penyakit Jantung Koroner",
+    "Dislipidemia"
+  ],
+  "current_visit": 1,
+  "unlocked": true,
+  "visits": [
+    {
+      "id": "visit001",
+      "visit_number": 1,
+      "difficulty": "Easy",
+      "title": "Kontrol Awal Pasca Pemasangan Stent",
+      "history": [
+        "Penyakit Jantung Koroner",
+        "Dislipidemia"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Normal Sinus Rhythm (NSR)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 5,
+      "case_id": "case007",
+      "ecg_file": "",
+      "unlocked": true,
+      "completed": false
+    },
+    {
+      "id": "visit002",
+      "visit_number": 2,
+      "difficulty": "Medium",
+      "title": "Palpitasi Saat Aktivitas",
+      "history": [
+        "Penyakit Jantung Koroner",
+        "Dislipidemia"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Premature Ventricular Contraction (PVC / VES)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 6,
+      "case_id": "case008",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    },
+    {
+      "id": "visit003",
+      "visit_number": 3,
+      "difficulty": "Hard",
+      "title": "Berdebar Cepat & Hampir Pingsan",
+      "history": [
+        "Penyakit Jantung Koroner",
+        "Dislipidemia"
+      ],
+      "learning_goals": [
+        "Mengidentifikasi Ventricular Tachycardia (VT)",
+        "Interpretasi grid EKG standar 25 mm/s",
+        "Pengambilan keputusan klinis"
+      ],
+      "estimated_time": 8,
+      "case_id": "case009",
+      "ecg_file": "",
+      "unlocked": false,
+      "completed": false
+    }
+  ],
+  "completed_visits": []
+}

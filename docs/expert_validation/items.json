@@ -1,0 +1,18 @@
+{
+  "instrument_version": "validation-1",
+  "rubric_version": "draft-2",
+  "scale": {
+    "relevance": {"min": 1, "max": 4},
+    "clarity": {"min": 1, "max": 4}
+  },
+  "domains": ["D1", "D2", "D3", "D4", "D5", "D6"],
+  "review_targets": [
+    "relevance",
+    "clarity",
+    "overlap",
+    "revision_comments"
+  ],
+  "ahp_included": false,
+  "pass_fail_included": false,
+  "final_weights_included": false
+}

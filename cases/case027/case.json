@@ -1,0 +1,202 @@
+{
+  "id": "case027",
+  "version": "1.3",
+  "story": {
+    "hospital": "RS Harapan Sehat",
+    "department": "Poli Jantung",
+    "time": "Kunjungan #3"
+  },
+  "dialogue": {
+    "nurse_intro": "Dok, Bu Endang datang pagi ini untuk pemeriksaan darah dan kontrol, namun tampak tegang dan jantungnya berdebar cepat.",
+    "doctor_intro": "Selamat pagi Bu Endang, tenang dulu ya Bu. Apa yang membuat Ibu tampak tegang dan berdebar pagi ini?",
+    "patient_opening": "Pagi Dok... jantung saya langsung berdebar cepat sejak tadi menunggu giliran pengambilan darah, saya memang selalu tegang kalau lihat jarum suntik.",
+    "patient_responses": [
+      "Tadi pagi di rumah sebelum berangkat ke rumah sakit, detak jantung saya tenang dan biasa saja.",
+      "Debarannya terasa cepat dan teratur, tanpa ada rasa meloncat-loncat atau acak seperti kunjungan lalu.",
+      "Tidak ada sesak napas, pusing melayang, maupun nyeri dada.",
+      "Tangan saya memang sedikit berkeringat dingin karena gugup menunggu dipanggil petugas laboratorium.",
+      "Biasanya begitu pemeriksaan selesai dan saya duduk tenang sebentar, debarannya perlahan melambat sendiri.",
+      "Hari ini saya tetap menjalani rekam EKG sesuai jadwal evaluasi dari poli."
+    ]
+  },
+  "clinical": {
+    "chief_complaint": [
+      "Jantung berdebar cepat dan teratur saat menunggu giliran pengambilan darah",
+      "Perasaan tegang dan cemas melihat jarum suntik",
+      "Saat di rumah sebelum berangkat ke poli detak jantung tenang dan normal",
+      "Tidak ada sesak napas, pusing melayang, maupun nyeri dada"
+    ],
+    "general_observation": [
+      "Sadar penuh (compos mentis)",
+      "Tampak tegang dan gugup"
+    ],
+    "vital_signs": {
+      "blood_pressure": "136/84 mmHg",
+      "heart_rate": 110,
+      "respiratory_rate": 21,
+      "temperature": 36.6,
+      "spo2": 98
+    },
+    "physical_exam": [
+      "Takikardia reguler 110 x/menit",
+      "Telapak tangan sedikit berkeringat dingin akibat kecemasan",
+      "Bunyi jantung S1 dan S2 reguler tanpa ekstra sistol"
+    ]
+  },
+  "investigations": {
+    "available": [
+      "Medical History",
+      "Vital Sign",
+      "ECG"
+    ]
+  },
+  "ecg": {
+    "dataset": "MIT-BIH",
+    "record": "122",
+    "lead": "MLII (Lead II)",
+    "sampling_rate": 360,
+    "file": "ecg.npy",
+    "viewer_file": "ecg_full.npy",
+    "annotation_index": 2448
+  },
+  "assessment": {
+    "reference": {
+      "diagnosis": "Sinus Tachycardia",
+      "clinical_decision": "Evaluasi faktor pencetus (kafein, stres, elektrolit) & pemantauan rawat jalan"
+    },
+    "domains": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "rubric_version": "validated-1.0",
+    "weights": null,
+    "rubric": {
+      "clinical_information": {
+        "expected_information": [
+          "Keluhan utama",
+          "Riwayat kejadian",
+          "Kondisi umum",
+          "Vital signs"
+        ],
+        "expected_investigations": [
+          "Medical History",
+          "Vital Sign",
+          "ECG"
+        ],
+        "relevant_findings": [
+          "Jantung berdebar cepat dan teratur saat menunggu giliran pengambilan darah",
+          "Perasaan tegang dan cemas melihat jarum suntik",
+          "Saat di rumah sebelum berangkat ke poli detak jantung tenang dan normal",
+          "Tidak ada sesak napas, pusing melayang, maupun nyeri dada",
+          "Sadar penuh (compos mentis)",
+          "Tampak tegang dan gugup",
+          "Tekanan darah 136/84 mmHg",
+          "Heart rate 110",
+          "Takikardia reguler 110 x/menit",
+          "Telapak tangan sedikit berkeringat dingin akibat kecemasan",
+          "Bunyi jantung S1 dan S2 reguler tanpa ekstra sistol"
+        ],
+        "distractors": {
+          "information": [
+            "Riwayat imunisasi masa kecil",
+            "Golongan darah dan rhesus",
+            "Riwayat alergi kosmetik"
+          ],
+          "investigation": [
+            "Foto Rontgen Pedis (Kaki)",
+            "Tes Fungsi Hati (SGOT/SGPT)",
+            "Audiometri Nada Murni",
+            "USG Abdomen"
+          ],
+          "cues": [
+            "Tidak ada riwayat trauma kepala",
+            "Bising usus normal pada auskultasi abdomen",
+            "Refleks pupil isokor (+/+)",
+            "Tidak ditemukan edema pada ekstremitas atas"
+          ]
+        }
+      },
+      "ecg_interpretation": {
+        "fields": {
+          "rhythm": {
+            "expected": "Teratur (Regular)",
+            "label": "Irama"
+          },
+          "p_wave": {
+            "expected": "Normal (positif di Lead II, selalu diikuti QRS)",
+            "label": "Gelombang P"
+          },
+          "qrs": {
+            "expected": "Sempit / Normal (0,06 – 0,12 detik / ≤ 3 kotak kecil)",
+            "label": "Kompleks QRS"
+          },
+          "premature_beat": {
+            "expected": "Tidak ada denyut prematur",
+            "label": "Denyut Prematur"
+          },
+          "overall_interpretation": {
+            "expected": "Aritmia Nodus SA (Sinus Takikardia / Bradikardia / Sinus Aritmia)",
+            "label": "Kesimpulan Irama"
+          }
+        }
+      },
+      "diagnostic_reasoning": {
+        "evidence_terms": [
+          "sinus takikardia",
+          "110",
+          "teratur",
+          "cemas",
+          "qrs sempit"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "menunjukkan"
+        ]
+      },
+      "decision_reasoning": {
+        "evidence_terms": [
+          "sinus takikardia",
+          "110",
+          "teratur",
+          "cemas",
+          "qrs sempit",
+          "hemodinamik",
+          "tatalaksana",
+          "evaluasi"
+        ],
+        "link_terms": [
+          "karena",
+          "sehingga",
+          "sesuai",
+          "mendukung",
+          "mencegah"
+        ]
+      }
+    },
+    "rubric_descriptors_ref": "services/rubric.py",
+    "scoring_policy": {
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "validated",
+      "expert_validation_required": false,
+      "weights_applied": true,
+      "pass_fail_applied": false
+    }
+  },
+  "feedback": {
+    "success": "Tepat! Diagnosis Sinus Tachycardia dan rencana klinis Anda sudah sesuai dengan bukti klinis dan rekaman EKG.",
+    "failure": "Tinjau kembali karakteristik gelombang EKG dan tanda vital pasien yang mengarah pada Sinus Tachycardia."
+  }
+}
