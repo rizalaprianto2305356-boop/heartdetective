@@ -61,7 +61,7 @@ def reset_all_game_progress() -> int:
         for patient_file in sorted(PATIENTS_DIR.glob("*.json")):
             try:
                 data = json.loads(patient_file.read_text(encoding="utf-8"))
-                data["current_visit"] = 1
+                data["current_visit"] = 0
                 data["completed_visits"] = []
                 if isinstance(data.get("visits"), list):
                     for idx, visit in enumerate(data["visits"]):
