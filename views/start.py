@@ -9,7 +9,10 @@ from core.navigation import (
     PAGE_HOME,
 )
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
+
+@st.cache_data(show_spinner=False)
 def _get_base64_image(image_path: Path) -> str | None:
     """Read local image and return base64 string if file exists."""
     if not image_path.exists():
@@ -20,30 +23,29 @@ def _get_base64_image(image_path: Path) -> str | None:
 def show() -> None:
     """Display the Start Screen with hospital yard background."""
 
-    bg_path = Path("E:\\heartdetective\\assets\\background\\hospital_yard.png")
+    bg_path = PROJECT_ROOT / "assets" / "background" / "hospital_yard.png"
     bg_b64 = _get_base64_image(bg_path)
 
     if bg_b64:
         bg_css = f"""
         background-image:
             linear-gradient(180deg, rgba(248, 251, 255, 0.80) 0%, rgba(248, 251, 255, 0.90) 100%),
-            url("data:image/png;base64,{bg_b64}");
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
+            url("data:image/png;base64,{bg_b64}") !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
         """
     else:
-        # Fallback jika file gambar belum ditaruh di assets/backgrounds/
         bg_css = """
-        background-color: #f8fbff;
+        background-color: #f8fbff !important;
         background-image:
             radial-gradient(circle at 15% 20%, rgba(25, 118, 210, 0.10) 0%, transparent 42%),
-            radial-gradient(circle at 85% 80%, rgba(46, 125, 50, 0.08) 0%, transparent 42%);
+            radial-gradient(circle at 85% 80%, rgba(46, 125, 50, 0.08) 0%, transparent 42%) !important;
         """
 
     st.markdown(
         f"""<style>
-[data-testid="stAppViewContainer"] {{
+[data-testid="stAppViewContainer"], .stApp {{
     {bg_css}
 }}
 [data-testid="stHeader"] {{
