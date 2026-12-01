@@ -95,3 +95,13 @@ body {
 
     padding-right: var(--spacing-lg);
 }
+
+/* Pastikan warna teks utama tetap kontras di atas background terang */
+.stApp, [data-testid="stAppViewContainer"] {
+    background-color: #f8fbff !important;
+    color: #0f172a !important;
+}
+
+.stApp h1, .stApp h2, .stApp h3, .stApp p, .stApp label {
+    color: #0f172a;
+}
