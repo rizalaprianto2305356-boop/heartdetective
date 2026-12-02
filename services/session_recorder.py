@@ -394,25 +394,24 @@ class SessionRecorder:
             "assessment_results": assessment,
         }
 
-def export_session_json(
-        self,
-        session_id: str,
-        output_dir: Path = DEFAULT_EXPORT_DIR,
-    ) -> Path:
-        """Write complete session bundle to data/player_records/players/<player_id>/<session_id>.json."""
-        bundle = self.build_session_bundle(session_id)
-        player_id = bundle["identity"]["player_id"]
+    def export_session_json(
+            self,
+            session_id: str,
+            output_dir: Path = DEFAULT_EXPORT_DIR,
+        ) -> Path:
+            """Write complete session bundle to data/player_records/players/<player_id>/<session_id>.json."""
+            bundle = self.build_session_bundle(session_id)
+            player_id = bundle["identity"]["player_id"]
 
-        player_folder = Path(output_dir) / player_id
-        player_folder.mkdir(parents=True, exist_ok=True)
+            player_folder = Path(output_dir) / player_id
+            player_folder.mkdir(parents=True, exist_ok=True)
 
-        out_path = player_folder / f"{session_id}.json"
-        out_path.write_text(
-            json.dumps(bundle, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
-        return out_path
-
+            out_path = player_folder / f"{session_id}.json"
+            out_path.write_text(
+                json.dumps(bundle, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            return out_path
 
 # ==========================================================
 # Streamlit Session State Helpers
