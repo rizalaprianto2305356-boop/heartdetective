@@ -523,6 +523,6 @@ def show() -> None:
         prev_page=PAGE_DECISION,
         next_page=PAGE_FINISH,
         prev_label="Sebelumnya",
-        next_label="Selesai",
+        next_label="✅ Selesai & Kembali ke Daftar Pasien",
         key_prefix="feedback",
     )

@@ -81,3 +81,5 @@ Pilih salah satu pasien untuk memulai pemeriksaan.
                 begin_case_session(visit.case_id)
 
                 go_to(PAGE_STORY)
+
+                
