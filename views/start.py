@@ -85,3 +85,5 @@ def show() -> None:
         """<p style="text-align:center;color:#64748b;font-size:12px;margin-top:2rem;">Version 1.0.0 • Universitas Negeri Malang</p>""",
         unsafe_allow_html=True,
     )
+    from services.admin_export_service import render_admin_data_panel
+    render_admin_data_panel()
