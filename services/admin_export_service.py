@@ -3,12 +3,13 @@
 Heart Detective
 ------------------------------------------------------------
 File    : admin_export_service.py
-Version : 1.0.0
+Version : 1.1.0
 
 Description
 -----------
 Provides password-protected admin utilities to inspect
-respondent records in SQLite and export CSV / .db backups.
+respondent records in SQLite, export CSV / .db backups,
+and trigger manual Google Sheets synchronization.
 ============================================================
 """
 
@@ -49,7 +50,7 @@ def _table_to_csv_bytes(conn: sqlite3.Connection, table_name: str) -> bytes:
 
 
 def render_admin_data_panel() -> None:
-    """Render collapsible admin panel to inspect & download respondent data."""
+    """Render collapsible admin panel to inspect, sync, & download respondent data."""
     with st.expander("🔐 Panel Peneliti / Admin (Rekap & Unduh Data Responden)"):
         pwd = st.text_input(
             "Masukkan Password Admin",
@@ -126,3 +127,32 @@ def render_admin_data_panel() -> None:
                     mime="text/csv",
                     use_container_width=True,
                 )
+
+            st.divider()
+            st.markdown("**☁️ Sinkronisasi Google Sheets**")
+            if st.button(
+                "🔄 Sinkronkan Semua Sesi ke Google Sheets Sekarang",
+                use_container_width=True,
+            ):
+                from services.gsheet_sync_service import sync_session_to_gsheet
+
+                try:
+                    cursor.execute("SELECT session_id FROM game_sessions;")
+                    session_rows = cursor.fetchall()
+                except sqlite3.OperationalError:
+                    session_rows = []
+
+                if not session_rows:
+                    st.warning("Belum ada sesi kunjungan di database lokal untuk disinkronkan.")
+                else:
+                    berhasil = 0
+                    pesan_terakhir = ""
+                    for (sid,) in session_rows:
+                        ok, msg = sync_session_to_gsheet(sid)
+                        pesan_terakhir = msg
+                        if ok:
+                            berhasil += 1
+                    if berhasil > 0:
+                        st.success(f"{berhasil} sesi berhasil dikirim ke Google Sheets!")
+                    else:
+                        st.error(pesan_terakhir)

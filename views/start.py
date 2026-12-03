@@ -87,28 +87,3 @@ def show() -> None:
     )
     from services.admin_export_service import render_admin_data_panel
     render_admin_data_panel()
-
-    st.divider()
-st.subheader("☁️ Sinkronisasi Google Sheets")
-if st.button("🔄 Sinkronkan Semua Sesi ke Google Sheets Sekarang", use_container_width=True):
-    from services.gsheet_sync_service import sync_session_to_gsheet
-    from services.session_recorder import get_recorder
-
-    recorder = get_recorder()
-    with recorder._connect() as conn:
-        rows = conn.execute("SELECT session_id FROM game_sessions").fetchall()
-
-    if not rows:
-        st.warning("Belum ada sesi di database lokal untuk disinkronkan.")
-    else:
-        berhasil = 0
-        pesan_terakhir = ""
-        for r in rows:
-            ok, msg = sync_session_to_gsheet(r["session_id"])
-            pesan_terakhir = msg
-            if ok:
-                berhasil += 1
-        if berhasil > 0:
-            st.success(f"{berhasil} sesi berhasil dikirim ke Google Sheets!")
-        else:
-            st.error(pesan_terakhir)
